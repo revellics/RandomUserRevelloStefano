@@ -8,7 +8,9 @@ Vedremo una visualizzazione a modi carte pokemon per gli utenti randomici.
 
 .
 ├── index.html   # struttura della pagina, form dei filtri e finestra "tavolo"
+
 ├── index.css    # tema, scheda profilo, mazzo e carte
+
 └── index.js     # chiamate API, rendering della scheda e logica del mazzo
 
 Crediti
